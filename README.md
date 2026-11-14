@@ -59,11 +59,6 @@ An analytical programmer specializing in full-stack engineering, combining deep 
 
 ---
 
-### 🚉 Regional Availability
-Based in **Carlinville, IL**, I am actively seeking **remote or hybrid** engineering, QA testing, or technical operations roles within the **Chicago** and **St. Louis** ecosystems. Located steps from the local Amtrak line, I am fully available for regular hybrid travel into regional office hubs for on-site collaboration, workshops, or deployment cycles.
-
----
-
 ### 📫 Let's Connect
 
 * 💼 **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/morrigan-powers-dev/)
