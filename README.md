@@ -13,7 +13,7 @@ An analytical programmer specializing in full-stack engineering, combining deep 
 
 ### 🎓 Academic Profile
 
-* **Arizona State University** | Bachelor of Science Program in Graphic Information Technology (Expected 2027)
+* **Arizona State University** | Bachelor of Science Program in Graphic Information Technology | Bachelor of Arts Program in History (Expected Graduation Spring 2028)
 * **Concentration:** Full-Stack Web Development | Minor: Media Content Creation
 * **GPA:** 3.98 | Honor: Dean's List
 * **Illinois College** | Coursework in Computer Science, Organizational & Strategic Communication, Accounting and Art & Design | Honor: Dean's List
