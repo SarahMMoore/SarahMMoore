@@ -141,6 +141,31 @@ Undergraduate coursework in:
 
 ---
 
+## GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=SarahMMoore&show_icons=true&theme=transparent&hide_border=true"
+    alt="GitHub Statistics"
+    height="180"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=SarahMMoore&layout=compact&theme=transparent&hide_border=true"
+    alt="Most Used Programming Languages"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=SarahMMoore&theme=transparent&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="90%"
+  />
+</p>
+
+---
+
 ## Featured Projects
 
 ### Lakeside Bookkeeping and Office Solutions
