@@ -273,5 +273,6 @@ Photography also gives me an opportunity to explore composition, lighting, and d
 ## Connect
 
 - **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/morrigan-powers-dev/)
+- **CodePen:** [CodePen Profile](https://codepen.io/SarahMMoore)
 - **Portfolio:** [morriganpowers.com](https://morriganpowers.com)
 - **Email:** [sarahmorrigan.si@gmail.com](mailto:sarahmorrigan.si@gmail.com)
