@@ -1,4 +1,4 @@
-<img width="1280" alt="Professional profile banner" src="https://github.com/user-attachments/assets/3e69f2d2-c60d-4675-a609-21c39ee043e3" />
+<img width="100%" alt="GitHub Profile Banner" src="https://github.com/user-attachments/assets/209ab756-031e-470b-a1d4-1fad75c1e913" />
 
 # Sarah Morrigan Moore
 
