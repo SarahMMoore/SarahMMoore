@@ -1,7 +1,9 @@
-<img width="1280" height="320" alt="Professional profile banner" src="https://github.com/user-attachments/assets/3e69f2d2-c60d-4675-a609-21c39ee043e3" />
+<img width="1280" alt="Professional profile banner" src="https://github.com/user-attachments/assets/3e69f2d2-c60d-4675-a609-21c39ee043e3" />
 
 # Sarah Morrigan Moore
-<img width="567" height="851" alt="s-moore-portrait" src="https://github.com/user-attachments/assets/ecd49b6e-c184-4f4d-a6d6-d8e0ab0edfd2" />
+
+<img align="right" width="200" alt="Portrait of Sarah Morrigan Moore" src="https://github.com/user-attachments/assets/ecd49b6e-c184-4f4d-a6d6-d8e0ab0edfd2" />
+
 ### Accounting Professional | Web Development & History Student | Entrepreneur & Creative Maker
 
 I bring more than 20 years of professional experience in accounting, corporate documentation, legal administration, and business operations, including approximately 15 years working in CPA firm environments.
