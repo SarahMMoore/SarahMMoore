@@ -1,66 +1,176 @@
+<img width="1280" height="320" alt="Professional profile banner" src="https://github.com/user-attachments/assets/3e69f2d2-c60d-4675-a609-21c39ee043e3" />
 
-<img width="1280" height="320" alt="banner" src="https://github.com/user-attachments/assets/3e69f2d2-c60d-4675-a609-21c39ee043e3" />
+# Sarah Morrigan Moore
 
+### Accounting & Business Administration | Full-Stack Web Development | History
 
+I bring more than 20 years of professional experience in accounting, corporate documentation, legal administration, and business operations, including approximately 15 years working in CPA firm environments.
 
-# Hi, I'm Sarah Morrigan Moore 👋
+I hold an Associate of Arts degree in Accounting, graduating Summa Cum Laude, and am currently pursuing concurrent undergraduate degrees at Arizona State University: a Bachelor of Science in Graphic Information Technology with a concentration in Full-Stack Web Development and a Bachelor of Arts in History.
 
-### Full-Stack Developer & Graphic Information Technology Student at ASU (GPA: 3.98)
-
-An analytical programmer specializing in full-stack engineering, combining deep roots in logic-based programming with a human-centered design approach. Leverages over 20 years of multifaceted professional experience in legal operations, corporate tax infrastructure, and complex database management to build secure, scalable, and highly optimized web applications.
-
----
-
-### 🎓 Academic Profile
-
-* **Arizona State University** | Bachelor of Science Program in Graphic Information Technology | Bachelor of Arts Program in History (Expected Graduation Spring 2028)
-* **Concentration:** Full-Stack Web Development 
-* **GPA:** 3.98 | Honor: Dean's List
-* **Illinois College** | Coursework in Computer Science, Organizational & Strategic Communication, Accounting and Art & Design | Honor: Dean's List
-* **Indian River State College** | Associate of Arts in Accounting | Honor: Summa Cum Laude
+My academic and professional interests span accounting, business information systems, web development, database management, visual communication, and historical research. I am particularly interested in applying technology to improve business operations, automate administrative processes, and make complex information more accessible.
 
 ---
 
-### 🛠️ Technical Toolkit
+## Lakeside Bookkeeping and Office Solutions
 
+I am currently establishing **Lakeside Bookkeeping and Office Solutions**, an independent business focused on providing bookkeeping and back-office administrative support to small businesses.
 
-| Category | Technologies, Tools, & Frameworks |
+The business brings together my professional accounting experience, administrative background, and technical education to help business owners maintain organized financial records and efficient administrative workflows.
+
+### Services
+
+- Monthly bookkeeping and general ledger maintenance
+- Bank and credit card reconciliations
+- Unaudited financial statement preparation
+- Accounts receivable and accounts payable
+- Sales tax tracking
+- Historical bookkeeping cleanups
+- Accountant-ready year-end handoff packets
+- Back-office administrative support
+
+I am also developing the company's website, visual identity, and digital infrastructure, applying my studies in graphic information technology and full-stack web development to the practical needs of my own business.
+
+---
+
+## Professional Background
+
+My professional experience encompasses accounting, taxation support, corporate administration, legal documentation, and business information management.
+
+### Accounting & Financial Administration
+
+- General ledger maintenance and transaction classification
+- Bank and credit card reconciliations
+- Accounts receivable and accounts payable
+- Financial record organization
+- Tax preparation support
+- Audit documentation and tracking
+- Financial spreadsheet development
+- Accounting software and database management
+
+### Corporate & Administrative Operations
+
+- Corporate and legal documentation
+- Electronic records management
+- Business process development
+- Administrative workflow automation
+- Database and information organization
+- Regulatory and compliance documentation
+- Operational and logistical coordination
+
+### Business Process Automation
+
+My experience includes developing an automated utility billing workbook containing more than 100 interconnected worksheets, integrating financial information and administrative processes within Microsoft Excel.
+
+---
+
+## Education
+
+### Arizona State University
+
+**Bachelor of Science in Graphic Information Technology**
+
+- Concentration: Full-Stack Web Development
+
+**Bachelor of Arts in History**
+
+- Concurrent degree program
+
+**Academic Standing**
+
+- ASU GPA: 3.98
+- Academic Honors: Dean's List
+- Expected Graduation: Spring 2028
+
+### Illinois College
+
+Undergraduate coursework in:
+
+- Computer Science
+- Organizational and Strategic Communication
+- Accounting
+
+**Academic Honors:** Dean's List
+
+### Indian River State College
+
+**Associate of Arts in Accounting**
+
+**Academic Honors:** Summa Cum Laude
+
+---
+
+## Technical Skills & Software
+
+| Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages & Scripting** | `Python` `Java` `SQL` `HTML5` `CSS3` `C++` `Visual Basic` |
-| **Development Tools** | `VS Code` `GitHub` `GitHub Desktop` `CodePen` `WordPress` `Anaconda` `Spyder` `Eclipse` |
-| **Database & Modeling** | `MS SQL` `Dbdiagram.io` `Draw.io` `ERD Plus` `Eraser AI` `MS ODBC for SQL` |
-| **Design & Media Production** | `Photoshop` `Illustrator` `InDesign` `Premiere Pro` `Lightroom Classic` `Acrobat Pro` `Adobe Bridge` |
-| **Enterprise Data & Finance** | `Advanced MS Excel (VBA/Macros)` `Google Workspace` `SharePoint` `CCH Axcess` `UltraTax CS` |
-| **Collaboration Platforms** | `Canvas` `Miro` `Slack` `Discord` `Zoom` |
+| **Accounting & Tax Software** | `CCH Axcess` `UltraTax CS` |
+| **Business & Financial Systems** | `Microsoft Excel` `VBA` `Macros` `Microsoft Office` `SharePoint` `Google Workspace` |
+| **Front-End Development** | `HTML5` `CSS3` `JavaScript` `jQuery` `jQuery UI` |
+| **Programming Languages** | `Python` `Java` `C++` `Visual Basic` |
+| **Database Development** | `SQL` `Microsoft SQL Server` `Relational Database Design` |
+| **Web Technologies** | `REST APIs` `AJAX` `JSON` `Web Storage` `WordPress` |
+| **Development Tools** | `Git` `GitHub` `GitHub Desktop` `VS Code` `CodePen` `Eclipse` `Anaconda` `Spyder` |
+| **Database Modeling** | `dbdiagram.io` `draw.io` `ERDPlus` |
+| **Graphic Design** | `Adobe Photoshop` `Illustrator` `InDesign` |
+| **Digital Media** | `Adobe Premiere Pro` `Lightroom Classic` `Acrobat Pro` `Adobe Bridge` |
+| **Collaboration & Productivity** | `Miro` `Slack` `Discord` `Zoom` |
 
 ---
 
-### 🚀 Featured Development & Design Projects
+## Featured Projects
 
-* **Pizza Ordering System - Relational Database Architecture**
-  * *Designed and deployed a structural relational database system from the ground up. Engineered complete Entity-Relationship Diagrams (ERDs) and schema models, mapping strict primary/foreign key data relationships. Developed raw SQL deployment scripts to create tables, handle relational data constraints, and execute multi-table structural queries.*
-  * **Tech Stack:** `SQL` | `MS SQL Server` | `Database Design & Relational Modeling` | `ERD Mapping`
+### Lakeside Bookkeeping and Office Solutions
 
-* **[Stock Portfolio Application](https://github.com/stockPortfolioApplication)**
-  * *Engineered an object-oriented Java application simulating real-world brokerage account logic. Designed modular state-management functions handling data tracking for cash deposits, withdrawals, real-time stock purchases, and sales, backed by an automated transactional tracking history.*
-  * **Tech Stack:** `Java` | `Object-Oriented Programming` | `Data Verification` | `Eclipse`
+A professional business website developed for my independent bookkeeping and administrative services business. This project integrates business development, brand identity, user interface design, and interactive web technologies.
 
-* **[Responsive Web Portfolio & Content Framework](https://morriganpowers.com)**
-  * *Designed and engineered a semantic, accessible web architecture to serve as a central hub for digital media and development assets. Focused heavily on high-contrast UI layouts, asset performance optimization using Adobe Creative Cloud, and cross-device media rendering.*
-  * **Tech Stack:** `HTML5` | `CSS3` | `VS Code` | `GitHub Pages`
+**Technologies:** `HTML` `CSS` `JavaScript` `jQuery UI` `REST APIs` `Web Storage` `Adobe Creative Cloud`
+
+### Tarocchi to Tarot | A History of Card Reading
+
+A digital history project exploring the development of tarot from fifteenth-century Italian card games to contemporary interpretations. The website combines historical research, visual communication, and responsive web development.
+
+**Technologies:** `HTML` `CSS` `JSON-LD` `Responsive Web Design` `Adobe Creative Cloud`
+
+### Pizza Ordering System
+
+A relational database project involving database architecture, entity-relationship modeling, SQL scripts, and relational data constraints.
+
+**Technologies:** `SQL` `Microsoft SQL Server` `ERD Modeling`
+
+### Stock Portfolio Application
+
+An object-oriented Java application simulating brokerage account operations, including deposits, withdrawals, stock purchases, sales, and transaction histories.
+
+**Technologies:** `Java` `Object-Oriented Programming` `Eclipse`
+
+### Personal Web Portfolio
+
+A personal website showcasing my academic, technical, and creative work.
+
+**Technologies:** `HTML` `CSS` `GitHub Pages` `Adobe Creative Cloud`
+
+[Visit my portfolio](https://morriganpowers.com)
 
 ---
 
-### 💼 Professional Operations Highlights
+## Academic & Professional Interests
 
-* **Data Scale Engineering:** Architected a high-scale, automated utility billing management platform in Excel utilizing over 100 integrated, relational sheets.
-* **System Compliance & Auditing:** Managed digital binders, finalized civil engineering audit reporting, and specialized database files under strict legal and financial frameworks.
-* **Logistics Management:** Managed full-lifecycle logistics, system transitions, and cross-state operational infrastructure moving across 25 states.
+- Accounting and Financial Information Systems
+- Small Business Development
+- Business Process Automation
+- Full-Stack Web Development
+- Relational Database Development
+- Information Architecture
+- User Interface Design and Accessibility
+- Graphic Design and Visual Communication
+- Digital Humanities
+- Historical Research and Digital Storytelling
 
 ---
 
-### 📫 Let's Connect
+## Connect
 
-* 💼 **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/morrigan-powers-dev/)
-* 📧 **Email:** sarahmorrigan.si@gmail.com
-* 🌐 **Portfolio:** [morriganpowers.com](https://morriganpowers.com)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/morrigan-powers-dev/)
+- **Portfolio:** [morriganpowers.com](https://morriganpowers.com)
+- **Email:** [sarahmorrigan.si@gmail.com](mailto:sarahmorrigan.si@gmail.com)
