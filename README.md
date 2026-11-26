@@ -179,6 +179,7 @@ A professional business website I am developing for my independent bookkeeping a
 A digital history project exploring the development of tarot from fifteenth-century Italian card games to contemporary interpretations. The website combines my interests in historical research, visual communication, and responsive web development.
 
 **Technologies:** `HTML` `CSS` `JSON-LD` `Responsive Web Design` `Adobe Creative Cloud`
+
 [Visit the site](https://tarocchitotarot.com)
 
 ### Pizza Ordering System
