@@ -223,6 +223,10 @@ A personal website showcasing my academic, technical, and creative work.
 - Religious history and esotericism
 - Digital storytelling
 - Historical information preservation and presentation
+- Creative nonfiction
+- Personal narratives and life writing
+- Travel writing
+- Digital publishing
 
 ### Design & Visual Communication
 
@@ -247,6 +251,16 @@ He enjoys traditional woodworking, particularly making furniture and birdhouses,
 I look forward to working alongside him in the woodshop, combining traditional woodworking tools and techniques with digital design and laser technology. Our goal is to create furniture, decorative pieces, engraved artwork, and other handcrafted items.
 
 Much like programming, I enjoy the process of starting with raw materials and an idea and gradually turning them into something tangible.
+
+### The Camper | A Guide to RV Living
+
+A collection of long-form creative nonfiction documenting five years of living and traveling in an RV with my family. Drawing on our personal experiences, I explore the realities of full-time RV travel, seasonal snowbird living, and full-time stationary RV living before eventually transitioning back to a traditional home.
+
+Through personal narratives, reflections, and practical insights, the website explores the challenges, freedoms, and everyday realities of an alternative lifestyle.
+
+**Project Focus:** `Creative Nonfiction` `Digital Storytelling` `Travel Writing` `Content Development` `Digital Publishing` `Web Design`
+
+[Visit The Camper | A Guide to RV Living](https://thecamperaguidetorvliving.com)
 
 ### Wildlife Photography
 
